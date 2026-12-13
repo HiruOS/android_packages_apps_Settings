@@ -81,6 +81,7 @@ open class FirmwareVersionScreen : PreferenceScreenMixin, PreferenceSummaryProvi
             +KernelVersionPreference()
             +LineageBuildDatePreference()
             +SimpleBuildNumberPreference()
+            +VanadiumOssPreference()
         }
 
     companion object {

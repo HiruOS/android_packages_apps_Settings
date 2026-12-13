@@ -71,4 +71,14 @@
         settings:enableCopying="true"
         settings:controller="com.android.settings.deviceinfo.firmwareversion.SimpleBuildNumberPreferenceController"/>
 
+    <!-- VanadiumOSS Team -->
+    <Preference
+        android:key="vanadium_oss_team"
+        android:title="@string/vanadium_oss_team_title"
+        android:summary="@string/vanadium_oss_team_summary"
+        settings:enableCopying="true">
+        <intent android:action="android.intent.action.VIEW"
+                android:data="https://gitlab.com/vanadium-oss"/>
+    </Preference>
+
 </PreferenceScreen>
