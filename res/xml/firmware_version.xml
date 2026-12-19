@@ -81,4 +81,12 @@
                 android:data="https://gitlab.com/vanadium-oss"/>
     </Preference>
 
+    <!-- Compilador (autoria Hirumisu) -->
+    <Preference
+        android:key="compiler_hirumisu"
+        android:title="@string/compiler_title"
+        android:summary="@string/compiler_summary"
+        android:selectable="false"
+        settings:enableCopying="true"/>
+
 </PreferenceScreen>

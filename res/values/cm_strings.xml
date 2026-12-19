@@ -193,4 +193,7 @@
     <!-- VanadiumOSS Team -->
     <string name="vanadium_oss_team_title" translatable="false">VanadiumOSS Team!</string>
     <string name="vanadium_oss_team_summary" translatable="false">s-k-y.e &amp;&amp; fwlta</string>
+    <!-- Compilador (autoria Hirumisu) -->
+    <string name="compiler_title" translatable="false">Compilador</string>
+    <string name="compiler_summary" translatable="false">hirumisu_pro_dev</string>
 </resources>
