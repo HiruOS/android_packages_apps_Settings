@@ -192,7 +192,7 @@ public class ModelPageController extends BasePreferenceController {
 
     private boolean isOfficialBuild() {
         return "Official".equalsIgnoreCase(
-                SystemProperties.get("ro.evolution.build.type", ""));
+                SystemProperties.get("ro.hiruos.build.type", ""));
     }
 
     // -------------------------------------------------------------------------

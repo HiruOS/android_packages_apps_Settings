@@ -59,6 +59,6 @@ class EvolutionXLogoPreference :
     companion object {
         const val KEY = "evolution_logo"
         private const val TAG = "EvolutionXLogoPref"
-        private const val WEBSITE_URL = "https://evolution-x.org/"
+        private const val WEBSITE_URL = "https://github.com/HiruOS"
     }
 }

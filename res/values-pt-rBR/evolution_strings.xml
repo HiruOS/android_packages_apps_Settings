@@ -5,7 +5,7 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- Device Info screen. Evolution X legal. -->
-    <string name="evolution_license_title">Evolution X: informações legais</string>
+    <string name="evolution_license_title">HiruOS legal</string>
     <!-- Android version screen, build maintainer -->
     <string name="build_maintainer_label">Mantido por</string>
     <string name="build_maintainer">Mantenedor da compilação</string>

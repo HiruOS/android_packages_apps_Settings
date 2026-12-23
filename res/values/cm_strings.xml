@@ -190,9 +190,9 @@
     <string name="face_enrolling_close_to_continue">Fold phone during setup</string>
     <string name="face_enrolling_close_to_continue_description">The phone must be folded to set up or use Face Unlock</string>
     <string name="face_enrolling_do_it_later">Do it later</string>
-    <!-- VanadiumOSS Team -->
-    <string name="vanadium_oss_team_title" translatable="false">VanadiumOSS Team!</string>
-    <string name="vanadium_oss_team_summary" translatable="false">s-k-y.e &amp;&amp; fwlta</string>
+    <!-- HiruOS devs -->
+    <string name="hiruos_dev_title" translatable="false">Desenvolvedor principal</string>
+    <string name="hiruos_dev_summary" translatable="false">Hirumisu — HiruOS · M</string>
     <!-- Compilador (autoria Hirumisu) -->
     <string name="compiler_title" translatable="false">Compilador</string>
     <string name="compiler_summary" translatable="false">hirumisu_pro_dev</string>

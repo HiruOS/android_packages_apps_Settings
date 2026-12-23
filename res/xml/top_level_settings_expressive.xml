@@ -29,7 +29,7 @@
         android:key="top_level_evolution_category">
         <com.android.settings.widget.HomepagePreference
             android:fragment="org.evolution.settings.EvolutionSettings"
-            android:icon="@drawable/ic_homepage_evolution"
+            android:icon="@drawable/ic_hiruos_entry"
             android:key="top_level_evolver"
             android:order="-160"
             android:title="@string/evolver_dashboard_title"

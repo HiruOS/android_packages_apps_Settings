@@ -6374,6 +6374,7 @@
 
         <!-- The Evolver -->
         <activity android:name="Settings$EvolutionSettingsActivity"
+                  android:icon="@mipmap/ic_launcher_evolver"
                   android:label="@string/evolver_dashboard_title"
                   android:exported="true">
             <intent-filter android:priority="1">
