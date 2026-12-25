@@ -474,6 +474,30 @@ public class DashboardFeatureProviderImpl implements DashboardFeatureProvider {
 
     @VisibleForTesting
     void bindIcon(Preference preference, Tile tile, boolean forceRoundedIcon) {
+        // HiruOS fix15 (hiruos_fix15_icons): icones IA coloridos nos
+        // itens escuros/cinza, sem tint. Titulo pt-BR + en.
+        CharSequence hiruTitle = tile.getTitle(mContext.getApplicationContext());
+        String hiruTitleText = hiruTitle == null ? "" : hiruTitle.toString().trim();
+        if (hiruTitleText.equalsIgnoreCase("Internet")) { preference.setIcon(R.drawable.ic_hiruos_internet); return; }
+        if (hiruTitleText.equalsIgnoreCase("Chips") || hiruTitleText.equalsIgnoreCase("SIMs") || hiruTitleText.equalsIgnoreCase("SIM cards")) { preference.setIcon(R.drawable.ic_hiruos_chips_sim); return; }
+        if (hiruTitleText.equalsIgnoreCase("Modo avião") || hiruTitleText.equalsIgnoreCase("Airplane mode")) { preference.setIcon(R.drawable.ic_hiruos_modo_aviao); return; }
+        if (hiruTitleText.equalsIgnoreCase("Ponto de acesso e tethering") || hiruTitleText.equalsIgnoreCase("Hotspot & tethering") || hiruTitleText.equalsIgnoreCase("Ponto de acesso")) { preference.setIcon(R.drawable.ic_hiruos_ponto_acesso); return; }
+        if (hiruTitleText.equalsIgnoreCase("VPN")) { preference.setIcon(R.drawable.ic_hiruos_vpn); return; }
+        if (hiruTitleText.equalsIgnoreCase("Conectividade adaptável") || hiruTitleText.equalsIgnoreCase("Adaptive connectivity")) { preference.setIcon(R.drawable.ic_hiruos_conectividade_adaptavel); return; }
+        if (hiruTitleText.equalsIgnoreCase("Segurança da rede móvel") || hiruTitleText.equalsIgnoreCase("Mobile network security")) { preference.setIcon(R.drawable.ic_hiruos_seguranca_rede_movel); return; }
+        if (hiruTitleText.equalsIgnoreCase("Economia de dados") || hiruTitleText.equalsIgnoreCase("Data Saver")) { preference.setIcon(R.drawable.ic_hiruos_economia_dados); return; }
+        if (hiruTitleText.equalsIgnoreCase("DNS particular") || hiruTitleText.equalsIgnoreCase("Private DNS")) { preference.setIcon(R.drawable.ic_hiruos_dns_particular); return; }
+        if (hiruTitleText.equalsIgnoreCase("Atualizações de software") || hiruTitleText.equalsIgnoreCase("Software updates")) { preference.setIcon(R.drawable.ic_hiruos_atualizacoes_software); return; }
+        if (hiruTitleText.equalsIgnoreCase("Modo de navegação") || hiruTitleText.equalsIgnoreCase("Navigation mode")) { preference.setIcon(R.drawable.ic_hiruos_modo_navegacao); return; }
+        if (hiruTitleText.equalsIgnoreCase("Circule para Pesquisar") || hiruTitleText.equalsIgnoreCase("Circle to Search")) { preference.setIcon(R.drawable.ic_hiruos_circule_pesquisar); return; }
+        if (hiruTitleText.equalsIgnoreCase("Regras") || hiruTitleText.equalsIgnoreCase("Rules")) { preference.setIcon(R.drawable.ic_hiruos_regras); return; }
+        if (hiruTitleText.equalsIgnoreCase("Configuração USB") || hiruTitleText.equalsIgnoreCase("USB configuration") || hiruTitleText.equalsIgnoreCase("Configuração USB padrão")) { preference.setIcon(R.drawable.ic_hiruos_configuracao_usb); return; }
+        if (hiruTitleText.equalsIgnoreCase("Botões") || hiruTitleText.equalsIgnoreCase("Buttons")) { preference.setIcon(R.drawable.ic_hiruos_botoes); return; }
+        if (hiruTitleText.equalsIgnoreCase("Perfis do sistema") || hiruTitleText.equalsIgnoreCase("System profiles")) { preference.setIcon(R.drawable.ic_hiruos_perfis_sistema); return; }
+        if (hiruTitleText.equalsIgnoreCase("Backup")) { preference.setIcon(R.drawable.ic_hiruos_backup); return; }
+        if (hiruTitleText.equalsIgnoreCase("Opções do desenvolvedor") || hiruTitleText.equalsIgnoreCase("Developer options")) { preference.setIcon(R.drawable.ic_hiruos_opcoes_desenvolvedor); return; }
+        if (hiruTitleText.equalsIgnoreCase("Opções de redefinição") || hiruTitleText.equalsIgnoreCase("Reset options")) { preference.setIcon(R.drawable.ic_hiruos_opcoes_redefinicao); return; }
+        if (hiruTitleText.equalsIgnoreCase("Gestos") || hiruTitleText.equalsIgnoreCase("Gestures")) { preference.setIcon(R.drawable.ic_hiruos_gestos); return; }
         // Icon provided by the content provider overrides any static icon.
         if (tile.getMetaData() != null
                 && tile.getMetaData().containsKey(META_DATA_PREFERENCE_ICON_URI)) {

@@ -165,7 +165,7 @@
     <application
             android:name=".SettingsApplication"
             android:label="@string/settings_label"
-            android:icon="@mipmap/ic_launcher_settings"
+            android:icon="@mipmap/hiru_ic_launcher"
             android:theme="@style/Theme.Settings"
             android:hardwareAccelerated="true"
             android:requiredForAllUsers="true"

@@ -22,9 +22,12 @@ import android.os.Build
 import android.os.UserManager
 import android.provider.Settings
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.res.vectorResource
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.layout.size
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.unit.dp
 import androidx.lifecycle.LifecycleOwner
 import com.android.settings.R
 import com.android.settings.core.SubSettingLauncher
@@ -32,7 +35,6 @@ import com.android.settings.development.DevelopmentSettingsDashboardFragment
 import com.android.settings.spa.preference.ComposePreferenceController
 import com.android.settingslib.spa.framework.util.collectLatestWithLifecycle
 import com.android.settingslib.spa.widget.preference.PreferenceModel
-import com.android.settingslib.spa.widget.ui.SettingsIcon
 import com.android.settingslib.spaprivileged.framework.common.userManager
 import com.android.settingslib.spaprivileged.model.enterprise.Restrictions
 import com.android.settingslib.spaprivileged.settingsprovider.settingsGlobalBooleanFlow
@@ -81,7 +83,12 @@ constructor(
                 override val title =
                     stringResource(com.android.settingslib.R.string.development_settings_title)
                 override val icon = @Composable {
-                    SettingsIcon(ImageVector.vectorResource(R.drawable.ic_settings_development))
+                    // HiruOS: icone IA colorido (sem tint), mesmo tamanho dos demais itens
+                    Image(
+                        painter = painterResource(R.drawable.ic_hiruos_opcoes_desenvolvedor),
+                        contentDescription = null,
+                        modifier = Modifier.size(40.dp),
+                    )
                 }
                 override val onClick = {
                     SubSettingLauncher(mContext).apply {

@@ -39,7 +39,7 @@
             android:key="system_update_settings"
             android:title="@string/system_update_settings_list_item_title"
             android:summary="@string/summary_placeholder"
-            android:icon="@drawable/ic_system_update"
+            android:icon="@drawable/ic_hiruos_atualizacoes_software"
             settings:keywords="@string/keywords_system_update_settings"
             settings:controller="com.android.settings.system.SystemUpdatePreferenceController">
             <intent android:action="android.settings.SYSTEM_UPDATE_SETTINGS"/>
@@ -69,7 +69,7 @@
         <Preference
             android:key="gesture_system_navigation_input_summary"
             android:title="@string/system_navigation_title"
-            android:icon="@drawable/ic_hand_gesture"
+            android:icon="@drawable/ic_hiruos_modo_navegacao"
             android:fragment="com.android.settings.gestures.SystemNavigationGestureSettings"
             settings:controller="com.android.settings.gestures.SystemNavigationPreferenceController"/>
 
@@ -116,7 +116,7 @@
         <Preference
             android:key="gesture_settings"
             android:title="@string/gesture_preference_title"
-            android:icon="@drawable/ic_settings_gestures"
+            android:icon="@drawable/ic_hiruos_gestos"
             android:fragment="com.android.settings.gestures.GestureSettings"
             settings:controller="com.android.settings.gestures.GesturesSettingPreferenceController" />
 
@@ -124,7 +124,7 @@
             android:key="search_gesture_press_hold"
             android:title="@string/search_gesture_feature_title"
             android:summary="@string/search_gesture_feature_summary"
-            android:icon="@drawable/ic_gesture_24px"
+            android:icon="@drawable/ic_hiruos_circule_pesquisar"
             settings:controller="com.android.settings.gestures.NavigationSettingsContextualSearchController" />
     </PreferenceCategory>
 
@@ -157,7 +157,7 @@
         <Preference
             android:key="default_usb_configuration"
             android:title="@string/usb_default_config_title"
-            android:icon="@drawable/ic_usb_24"
+            android:icon="@drawable/ic_hiruos_configuracao_usb"
             android:fragment="com.android.settings.connecteddevice.usb.UsbDefaultFragment"/>
 
     </PreferenceCategory>
